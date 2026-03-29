@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#faf9f7"/>
+  <polygon points="400,120 520,280 400,440 280,280" fill="#e8c4d4" fill-opacity="0.5" stroke="#b8325f" stroke-width="2"/>
+  <text x="400" y="520" text-anchor="middle" fill="#4a4a55" font-family="system-ui,sans-serif" font-size="18">Award / competition placeholder</text>
+</svg>
