@@ -7,7 +7,7 @@ export function Vision() {
         </h2>
         <div className="mt-10 max-w-prose mx-auto space-y-6 text-lg text-[var(--color-ink-muted)]">
           <p>
-            We believe the future of cancer care is not just about removing tumors—it&apos;s about preventing
+            We believe the future of cancer care is not just about removing tumors, it&apos;s about preventing
             them from coming back.
           </p>
           <p>

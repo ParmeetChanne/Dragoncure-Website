@@ -8,20 +8,20 @@ const heroTags = ["Vegan Capsule", "Non-Toxic", "Non-GMO"];
 
 export function Hero() {
   return (
-    <section className="relative min-h-[100svh] overflow-hidden" aria-label="Introduction">
+    <section id="hero" className="relative min-h-[100svh] overflow-hidden" aria-label="Introduction">
       <Image
         src={LEAF_BG}
         alt=""
         fill
         priority
-        className="scale-105 object-cover blur-[2px]"
+        className="scale-105 object-cover"
         sizes="100vw"
       />
       <div
-        className="absolute inset-0 bg-[#0f2418]/75 mix-blend-multiply"
+        className="absolute inset-0 bg-[#0f2418]/40 mix-blend-multiply"
         aria-hidden
       />
-      <div className="absolute inset-0 bg-[#1a2e22]/55" aria-hidden />
+      <div className="absolute inset-0 bg-[#1a2e22]/28" aria-hidden />
 
       <div className="relative z-10 mx-auto flex min-h-[100svh] w-full max-w-[min(1480px,calc(100vw-1rem))] flex-col justify-center px-2 py-20 sm:px-3 sm:py-24 md:max-w-[min(1480px,calc(100vw-2rem))] lg:px-4">
         <div className="flex w-full flex-col overflow-hidden rounded-2xl border border-white/50 bg-white shadow-[0_28px_90px_-24px_rgba(8,35,22,0.45),0_12px_40px_-16px_rgba(8,35,22,0.18)] lg:min-h-[min(420px,52svh)] lg:flex-row lg:items-stretch lg:rounded-3xl">

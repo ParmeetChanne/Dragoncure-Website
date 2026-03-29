@@ -66,10 +66,6 @@ export function Gap() {
         <h2 className="text-3xl font-bold tracking-tight text-[var(--color-ink)] sm:text-4xl">
           Why current treatments fall short
         </h2>
-        <p className="mt-3 max-w-prose text-[var(--color-ink-muted)]">
-          Today&apos;s tools save lives—but they leave a structural gap where resistant stem-like populations
-          can persist.
-        </p>
         <ul className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {points.map((p) => (
             <li

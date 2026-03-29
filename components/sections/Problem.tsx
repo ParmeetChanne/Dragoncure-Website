@@ -4,11 +4,9 @@ export function Problem() {
   return (
     <section id="problem" className="scroll-mt-24 border-b border-[var(--color-border)] bg-[var(--color-mint)] py-16 sm:py-24">
       <div className="mx-auto max-w-5xl px-4 sm:px-6">
-        <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[var(--color-forest-mid)]">
-          About the challenge
-        </p>
+      
         <h2 className="mt-3 text-3xl font-bold tracking-tight text-[var(--color-ink)] sm:text-4xl">
-          The problem
+          The Problem
         </h2>
         <p className="mt-2 text-lg font-medium text-[var(--color-ink)]">Cancer treatment has a hidden gap.</p>
         <div className="mt-8 max-w-prose space-y-4 text-[var(--color-ink-muted)]">

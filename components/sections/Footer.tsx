@@ -16,7 +16,7 @@ export function Footer() {
           <div>
             <p className="text-lg font-bold">DragonCure</p>
             <p className="mt-3 text-sm leading-relaxed text-white/65">
-              Targeting the root of cancer relapse through research-led plant therapeutics.
+              Targeting the root of cancer relapse through research-led nutraceuticals.
             </p>
             <a
               href="mailto:hello@dragoncure.com"

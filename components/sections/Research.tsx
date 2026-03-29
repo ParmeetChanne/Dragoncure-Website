@@ -51,8 +51,7 @@ export function Research() {
           Powered by proprietary blends and potent research signals
         </h2>
         <p className="mx-auto mt-4 max-w-2xl text-center text-[var(--color-forest-mid)]">
-          Our work is grounded in years of exploration and early-stage validation—not a substitute for
-          standard care.
+          Our work is grounded in 10+ years of exploration and early-stage validation.
         </p>
 
         <ul className="mt-14 grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
